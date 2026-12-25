@@ -1,6 +1,6 @@
 # Experimental Verification of Bipartite E91 and Tripartite GHZ Protocols
 
-Implementation and experimental comparison of the bipartite **E91** (CHSH inequality) and tripartite **GHZ** (Mermin inequality) quantum key distribution protocols using **Qiskit** and **IBM Quantum** hardware (`ibm_fez`), with and without a simulated intercept-resend eavesdropper (Eve).
+Implementation and experimental comparison of the bipartite **E91** (CHSH inequality) and tripartite **GHZ** (Mermin inequality) quantum key distribution protocols using **Qiskit** and **IBM Quantum** hardware, with and without a simulated intercept-resend eavesdropper (Eve).
 
 📄 **Full Paper:** [Read `E91_GHZ_Protocols.pdf`](./E91_GHZ_Protocols.pdf)
 
